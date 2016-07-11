@@ -1,0 +1,19 @@
+https://www.seleniumeasy.com/selenium-tutorials/xpath-tutorial-for-selenium
+
+
+
+
+	final WebDriver driver = new ChromeDriver();
+		driver.get("http://demos.telerik.com/kendo-ui/grid/filter-row");
+		// To locate table.
+		WebElement myedit = driver.findElement(By
+				.xpath(".//*[@id='grid']/div[1]/div/table/thead/tr[1]/th[1]"));
+		// To locate rows of table.
+		System.out.println(myedit.getText());
+		
+		WebElement myedit1 = driver.findElement(By
+				.xpath(".//*[@id='grid']/div[1]/div/table/thead/tr[1]/th[1]/following::table/tbody/tr[1]"));
+		// To locate rows of table.
+		System.out.println(myedit1.getText());
+
+
