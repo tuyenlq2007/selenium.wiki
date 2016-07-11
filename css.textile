@@ -35,3 +35,17 @@ driver.maximize_window()
 content = driver.find_element_by_css_selector('table tbody tr:nth-of-type(1) td[role="gridcell"]:nth-of-type(3)')
 #/html/body/div[3]/div[2]/div[1]/div/div[2]/table/tbody/tr[1]/td[3]
 print (content.text)
+
+
+#next sibling
+from selenium import webdriver
+driver =  webdriver.Chrome()
+driver.get("http://demos.telerik.com/kendo-ui/grid/filter-row")
+driver.maximize_window()
+#content = driver.find_element_by_css_selector('#main div#exampleWrap div#example div#grid.k-grid.k-widget div.k-grid-content.k-auto-scrollable table tbody tr:nth-of-type(1) td:nth-of-type(3)')
+#content = driver.find_element_by_css_selector('#main div#exampleWrap div#example div#grid.k-grid.k-widget div.k-grid-content.k-auto-scrollable table tbody tr:nth-of-type(1) td[role="gridcell"]:nth-of-type(3)')
+#content = driver.find_element_by_css_selector('table tbody tr:nth-of-type(1) td[role="gridcell"]:nth-of-type(3)')
+#next sibling
+content = driver.find_element_by_css_selector('table tbody tr:nth-of-type(1) td[role="gridcell"]:nth-of-type(3) + td')
+#/html/body/div[3]/div[2]/div[1]/div/div[2]/table/tbody/tr[1]/td[3]
+print (content.text)
