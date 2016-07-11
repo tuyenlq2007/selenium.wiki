@@ -6,3 +6,10 @@ https://www.ibm.com/developerworks/library/a-automating-ria/
 css:
 
 https://saucelabs.com/selenium/css-selectors
+
+angular webpage
+
+http://demos.telerik.com/kendo-ui/grid/virtualization-local-data
+http://demos.telerik.com/kendo-ui/grid/virtualization-local-data
+http://demos.telerik.com/kendo-ui/grid/frozen-columns
+http://demos.telerik.com/kendo-ui/grid/filter-row
