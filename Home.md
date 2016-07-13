@@ -2,6 +2,7 @@ Cucumber
 
 https://www.ibm.com/developerworks/library/a-automating-ria/
 
+https://www.relishapp.com/rspec/rspec-expectations/v/2-0/docs/matchers/equality-matchers
 
 css:
 
