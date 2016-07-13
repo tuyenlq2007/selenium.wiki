@@ -7,6 +7,10 @@ css:
 
 https://saucelabs.com/selenium/css-selectors
 
+xpath:
+
+https://www.seleniumeasy.com/selenium-tutorials/xpath-tutorial-for-selenium
+
 angular webpage
 
 http://demos.telerik.com/kendo-ui/grid/editing-popup
