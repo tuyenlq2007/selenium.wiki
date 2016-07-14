@@ -12,6 +12,8 @@ xpath:
 
 https://www.seleniumeasy.com/selenium-tutorials/xpath-tutorial-for-selenium
 
+http://toolsqa.com/selenium-webdriver/choosing-effective-xpath/
+
 angular webpage
 
 http://demos.telerik.com/kendo-ui/grid/editing-popup
