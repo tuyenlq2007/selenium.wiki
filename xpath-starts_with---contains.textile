@@ -1,0 +1,9 @@
+driver.find_element_by_xpath(‘//*[starts-with(@title,“Recognise these”)]’)
+
+<td role="gridcell">Vins et alcools Chevalier</td>
+
+ driver = Selenium::WebDriver.for :firefox
+ driver.navigate.to "http://demos.telerik.com/kendo-ui/grid/filter-row"
+ sleep 1
+ element = driver.find_elements(:xpath, ".//td[contains(@role,'gridcell')]")
+puts element[1].text
