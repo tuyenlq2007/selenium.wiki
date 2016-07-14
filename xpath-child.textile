@@ -1,4 +1,10 @@
 
+driver = Selenium::WebDriver.for :firefox
+driver.navigate.to "http://demos.telerik.com/kendo-ui/treelist/angular"
+sleep 1
+ element = driver.find_element(:xpath, ".//div[3]/div[2]/div/div/div/div[2]/table/tbody/child::tr[1]/td[5]/button")
+ element.click
+
 
 # driver = Selenium::WebDriver.for :firefox
 # driver.navigate.to "http://demos.telerik.com/kendo-ui/dropdownlist/index"
