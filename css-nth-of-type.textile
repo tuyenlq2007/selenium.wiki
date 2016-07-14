@@ -1,0 +1,5 @@
+driver = Selenium::WebDriver.for :firefox
+ driver.navigate.to "http://demos.telerik.com/kendo-ui/treelist/angular"
+ sleep 1
+ element = driver.find_element(:css, "#main div#exampleWrap div#example.ng-scope div.ng-scope div.k-treelist.k-grid.k-widget div.k-grid-content.k-auto-scrollable table tbody tr:nth-of-type(1) td:nth-of-type(5) button")
+ element.click
