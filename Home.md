@@ -14,6 +14,10 @@ https://www.seleniumeasy.com/selenium-tutorials/xpath-tutorial-for-selenium
 
 http://toolsqa.com/selenium-webdriver/choosing-effective-xpath/
 
+watir
+
+https://watir.com/examples/
+
 angular webpage
 
 http://demos.telerik.com/kendo-ui/grid/editing-popup
@@ -22,3 +26,5 @@ http://demos.telerik.com/kendo-ui/grid/virtualization-local-data
 http://demos.telerik.com/kendo-ui/grid/virtualization-local-data
 http://demos.telerik.com/kendo-ui/grid/frozen-columns
 http://demos.telerik.com/kendo-ui/grid/filter-row
+
+
