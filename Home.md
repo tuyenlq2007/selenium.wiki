@@ -18,6 +18,8 @@ watir
 
 https://watir.com/examples/
 
+https://github.com/watir/watir/wiki/HTML-Elements-Supported-by-Watir
+
 angular webpage
 
 http://demos.telerik.com/kendo-ui/grid/editing-popup
